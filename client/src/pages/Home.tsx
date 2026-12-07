@@ -339,7 +339,7 @@ export default function Home() {
             <div className="timeline">
               <article className="timeline-item">
                 <span className="timeline-year">2026</span>
-                <div><h3>Frontend Developer <span>— TenzorSoft</span></h3><p>Worked on enterprise projects, building frontend and backend features, integrating third-party APIs, collaborating with QA, and maintaining technical documentation.</p></div>
+                <div><h3>Full-Stack Engineer <span>— TenzorSoft</span></h3><p>Worked on enterprise projects across frontend and backend features, integrated third-party APIs, collaborated with QA, maintained technical documentation, and supported Git-based CI/CD, environment configuration, and deployment workflows.</p></div>
               </article>
               <article className="timeline-item">
                 <span className="timeline-year">2025 → now</span>

@@ -261,9 +261,9 @@ def build_master():
     add_section_heading(doc, 'Profile')
     add_body(doc, 'Frontend developer and penetration tester with a software development background. I build responsive web experiences, connect them to practical APIs and data systems, and assess applications through authorized testing, OWASP-oriented review, and security-focused reporting.')
     add_section_heading(doc, 'Professional experience')
-    add_role(doc, 'Frontend Developer', 'TenzorSoft', '2026', 'Tashkent, Uzbekistan', [
-        'Worked on enterprise projects, developing frontend and backend features for web applications and building reusable components.',
-        'Integrated third-party APIs, collaborated with QA to resolve bugs, and maintained technical documentation for enterprise delivery.',
+    add_role(doc, 'Full-Stack Engineer', 'TenzorSoft', '2026', 'Tashkent, Uzbekistan', [
+        'Worked on enterprise projects across frontend and backend features for web applications and built reusable components.',
+        'Integrated third-party APIs, collaborated with QA, maintained technical documentation, and supported Git-based CI/CD, environment configuration, and deployment workflows.',
     ])
     add_role(doc, 'Penetration Tester', 'Self-directed', '2025–Present', 'Remote / authorized targets and labs', [
         'Perform authorized web application testing and bug bounty research with a focus on application behavior, authentication, authorization, and configuration.',
@@ -306,9 +306,9 @@ def build_fullstack():
     add_skill_line(doc, 'Ship', 'Git, CI/CD, Docker, deployment workflows, environment configuration, SSR, ISR, SEO, Linux, Bash, DevOps')
     add_skill_line(doc, 'Extend', 'Python scripting, C#, third-party API integration')
     add_section_heading(doc, 'Experience')
-    add_role(doc, 'Frontend Developer', 'TenzorSoft', '2026', 'Tashkent, Uzbekistan', [
-        'Worked on enterprise projects, developing frontend and backend features with reusable components and clear technical documentation.',
-        'Integrated third-party APIs and collaborated with QA to resolve bugs and improve the quality of shipped enterprise software.',
+    add_role(doc, 'Full-Stack Engineer', 'TenzorSoft', '2026', 'Tashkent, Uzbekistan', [
+        'Worked on enterprise projects across frontend and backend features with reusable components and clear technical documentation.',
+        'Integrated third-party APIs, collaborated with QA, and supported Git-based CI/CD, environment configuration, and deployment workflows for enterprise software.',
     ])
     add_role(doc, 'Software Developer', 'Independent / project work', 'Earlier experience', 'Remote', [
         'Built frontend and backend features, reusable UI components, and API-connected flows for web application work.',
