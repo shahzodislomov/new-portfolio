@@ -140,6 +140,10 @@ def add_title(doc, title, subtitle):
     p.alignment = WD_ALIGN_PARAGRAPH.RIGHT
     set_spacing(p, after=0)
     add_hyperlink(p, 'github.com/shahzodislomov', 'https://github.com/shahzodislomov')
+    p = right.add_paragraph()
+    p.alignment = WD_ALIGN_PARAGRAPH.RIGHT
+    set_spacing(p, after=0)
+    add_hyperlink(p, 'Hack The Box profile', 'https://profile.hackthebox.com/profile/019c8b9e-9835-730f-a5ca-060dc75ef3b8')
     rule = doc.add_paragraph()
     set_spacing(rule, before=5, after=6)
     pPr = rule._p.get_or_add_pPr()
@@ -203,7 +207,7 @@ def add_role(doc, role, org, dates, location, bullets):
 
 def add_skill_line(doc, label, content):
     p = doc.add_paragraph()
-    set_spacing(p, after=3, line=1.05)
+    set_spacing(p, after=2, line=1.05)
     add_text(p, label + '  ', size=8.8, bold=True, color=INK)
     add_text(p, content, size=8.8, color=MUTED)
     return p
@@ -253,7 +257,7 @@ def setup_doc(doc):
 
 def build_master():
     doc = setup_doc(Document())
-    add_title(doc, 'Shahzod Islomov', 'Frontend Developer · Full-Stack Engineer · Penetration Tester')
+    add_title(doc, 'Shahzod Islomov', 'Full-Stack Engineer · Penetration Tester')
     add_section_heading(doc, 'Profile')
     add_body(doc, 'Frontend developer and penetration tester with a software development background. I build responsive web experiences, connect them to practical APIs and data systems, and assess applications through authorized testing, OWASP-oriented review, and security-focused reporting.')
     add_section_heading(doc, 'Professional experience')
@@ -292,7 +296,7 @@ def build_master():
 
 def build_fullstack():
     doc = setup_doc(Document())
-    add_title(doc, 'Shahzod Islomov', 'Full-Stack Developer · JavaScript · TypeScript · Python · Penetration Tester')
+    add_title(doc, 'Shahzod Islomov', 'Full-Stack Developer')
     add_section_heading(doc, 'Summary')
     add_body(doc, 'Full-stack developer and penetration tester focused on responsive interfaces, dependable APIs, maintainable data flows, and authorized security testing. Strong frontend foundation in React and Next.js, with working knowledge across Node.js, Express, REST, MongoDB, PostgreSQL, Prisma, Python, CI/CD, Docker, Linux, and application security.')
     add_section_heading(doc, 'Engineering strengths')

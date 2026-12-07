@@ -372,6 +372,7 @@ export default function Home() {
                 <a href="tel:+998970347773"><Phone size={15} /> +998 97 034 77 73</a>
                 <a href="https://linkedin.com/in/shahzodislomov" target="_blank" rel="noreferrer"><Linkedin size={15} /> LinkedIn</a>
                 <a href="https://github.com/shahzodislomov" target="_blank" rel="noreferrer"><Github size={15} /> GitHub</a>
+                <a href="https://profile.hackthebox.com/profile/019c8b9e-9835-730f-a5ca-060dc75ef3b8" target="_blank" rel="noreferrer"><ShieldCheck size={15} /> Hack The Box</a>
               </div>
             </div>
           </div>
