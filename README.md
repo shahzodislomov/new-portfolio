@@ -1,14 +1,69 @@
-# Motion Lab Launch Demo
+# Shahzod Islomov — Portfolio
 
-React / Express / tRPC / Drizzle starter, adapted from the Sandbox web-db-user template.
+A dark, cinematic personal portfolio built with React 19, TypeScript, Vite and
+Tailwind CSS 4. The site is fully static: no backend, auth, or database calls are
+required to render it.
 
-- `pnpm dev`: development server; honors `PORT` (default 3000).
-- `pnpm build` / `pnpm start`: build and serve `dist/index.js` and `dist/public/`.
-- `pnpm db:migrate`: apply checked-in migrations. `pnpm db:push`: generate and apply new schema changes.
-- `pnpm check` / `pnpm test`: types and application tests.
+## Stack
 
-Start with the Webdev skill's default-template guide. Platform login, storage, payments and service contracts live in its shared references; read the relevant capability before extending its helper.
+- [React 19](https://react.dev) + TypeScript
+- [Vite 7](https://vite.dev)
+- [Tailwind CSS 4](https://tailwindcss.com)
+- [wouter](https://github.com/molefrog/wouter) for routing
+- [shadcn/ui](https://ui.shadcn.com) primitives (Radix + Tailwind)
+- [lucide-react](https://lucide.dev) icons
+- [Geist](https://vercel.com/font) variable fonts
 
-`server/_core/publicConfig.ts` exposes only named public runtime values. Private keys stay server-side. The platform serves managed `/manus-storage/` assets; the application does not register a second proxy.
+## Getting started
 
-Platform configuration is readable and editable through `webdev.config`. Default settings are initial values, not enforced constraints. The agent may modify the files, commands and configuration or follow the flexible guide for another stack.
+```bash
+pnpm install
+pnpm dev
+```
+
+Open http://localhost:3000.
+
+### Build
+
+```bash
+pnpm build     # type-check + production build into dist/
+pnpm preview   # preview the production build
+pnpm check     # type-check only
+```
+
+## Project structure
+
+```
+client/
+  index.html            # HTML shell + metadata
+  public/               # static assets
+  src/
+    App.tsx             # routes (Home, 404)
+    main.tsx            # entry point
+    index.css           # Tailwind theme + global styles
+    pages/Home.tsx      # the portfolio
+    pages/NotFound.tsx
+    components/ui/      # shadcn/ui components
+    components/ErrorBoundary.tsx
+    contexts/ThemeContext.tsx
+    hooks/useMobile.tsx
+    lib/utils.ts
+drizzle/                # optional schema + migrations (not used by the site)
+```
+
+## Deployment
+
+The build output is a static site in `dist/`. Deploy it to any static host
+(Vercel, Netlify, Cloudflare Pages, GitHub Pages). Build command: `pnpm build`,
+output directory: `dist`.
+
+## Notes
+
+- The page content (projects, stack, contact) lives in `client/src/pages/Home.tsx`.
+- `drizzle/` and `drizzle.config.ts` are kept for future full-stack work but are
+  not required by the static site. `pnpm db:*` needs a `DATABASE_URL`.
+- Update the title and social metadata in `client/index.html`.
+
+## License
+
+MIT
